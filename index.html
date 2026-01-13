@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roofing Agency</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="font-sans text-gray-800">
+
+  <!-- HERO BACKGROUND WRAPPER -->
+  <div class="relative bg-cover bg-center bg-fixed hero-background">
+
+    <!-- OVERLAY -->
+    <div class="absolute inset-0 bg-black/50"></div>
+
+    <!-- TOP INFO BAR -->
+    <div class="relative z-10 border-b border-white/20" id="top-info-bar-dark-background">
+      <div class="max-w-7xl mx-auto px-6 py-2 flex justify-between items-center text-sm text-white">
+
+        <!-- LEFT -->
+        <div class="flex items-center justify-between w-full">
+          <span class="flex items-center gap-2">
+            (+1) 2345 6789
+          </span>
+          <span class="hidden md:flex items-center gap-2">
+            11001 14th Street Ave, San Francisco, CA
+          </span>
+          <div class="flex items-center gap-4">
+            <a href="#" title="Facebook" class="hover:text-red-400 transition"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" title="Twitter" class="hover:text-red-400 transition"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" title="Instagram" class="hover:text-red-400 transition"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" title="LinkedIn" class="hover:text-red-400 transition"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- RIGHT -->
+
+      </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="relative z-10 bg-transparent">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center text-white" id="navbar-menus-dark-background">
+
+        <h1 class="text-2xl font-bold">Roofix</h1>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex gap-6 font-medium">
+          <a href="#" class="hover:text-red-400 transition">Home</a>
+          <a href="#about" class="hover:text-red-400 transition">About</a>
+          <a href="#services" class="hover:text-red-400 transition">Services</a>
+          <a href="#contact" class="hover:text-red-400 transition">Contact</a>
+        </nav>
+
+        <!-- Right Section -->
+        <div class="flex items-center gap-4">
+
+          <!-- Get Quote -->
+          <button class="hidden md:block bg-red-600 hover:bg-red-700 px-4 py-2 rounded-md transition">
+            Get Quote
+          </button>
+
+          <!-- Hamburger -->
+          <button id="menuBtn" class="md:hidden text-white text-3xl">
+            <span id="menuIcon">☰</span>
+          </button>
+
+
+        </div>
+
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobileMenu" class="hidden bg-[#0f1f3a] md:hidden">
+        <nav class="flex flex-col px-6 py-6 gap-4 text-white text-lg">
+          <a href="#" class="hover:text-red-400 mx-auto">Home</a>
+          <a href="#about" class="hover:text-red-400 mx-auto">About</a>
+          <a href="#services" class="hover:text-red-400 mx-auto">Services</a>
+          <a href="#contact" class="hover:text-red-400 mx-auto">Contact</a>
+          <button class="bg-red-600 hover:bg-red-700 py-2 rounded-md mt-4">
+            Get Quote
+          </button>
+        </nav>
+      </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="relative z-10 h-[80vh] flex items-center">
+      <div class="px-6 text-white">
+        <div class="max-w-xl">
+          <p class="text-red-400 font-semibold mb-3">
+            Trusted Roofing Agency
+          </p>
+          <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+            Quality Roofing Solutions You Can Trust
+          </h2>
+          <p class="text-gray-200 mb-8">
+            Professional roofing services for residential and commercial buildings.
+          </p>
+          <div class="flex gap-4">
+            <button class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded-md font-semibold transition flex items-center gap-2 text-white">
+              <i class="fa-solid fa-phone"></i>
+              (+1) 2345 6789
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- INSPECTION REQUEST + ABOUT SECTION -->
+  <section class="bg-white py-24 relative" id="about">
+
+    <!-- REQUEST FORM -->
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="bg-white shadow-xl rounded-lg p-6 flex flex-col md:flex-row items-center gap-4 -mt-40 relative z-10">
+
+        <div class="flex-1">
+          <p class="text-red-600 text-sm font-semibold">Quick Service Request</p>
+          <h3 class="text-xl font-bold">Send Inspection Request</h3>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-3 w-full md:w-auto">
+          <input type="text" placeholder="Enter your full name" class="border px-4 py-2 rounded-md w-full md:w-60 focus:outline-none focus:ring-2 focus:ring-red-500">
+          <input type="tel" placeholder="Phone number" class="border px-4 py-2 rounded-md w-full md:w-48 focus:outline-none focus:ring-2 focus:ring-red-500">
+          <button class="bg-red-600 hover:bg-red-700 text-white px-6 py-2 rounded-md font-semibold">
+            SEND
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ABOUT CONTENT -->
+
+
+    <div class="max-w-7xl mx-auto px-6 mt-20 grid md:grid-cols-2 gap-16 items-center">
+
+      <!-- LEFT IMAGES -->
+      <div class="relative">
+        <img src="https://images.unsplash.com/photo-1597047084897-51e81819a499" alt="Roofing work in progress" class="rounded-lg shadow-lg w-full">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d" alt="Roofing tools and materials" class="rounded-lg shadow-lg w-2/3 absolute -bottom-16 right-0 border-8 border-white">
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div>
+        <p class="text-red-600 font-semibold mb-2">About Company</p>
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">
+          Professional Roofing Contractors
+        </h2>
+
+        <p class="text-gray-600 mb-4">
+          Donec rutrum congue leo eget malesuada. Sed porttitor lectus nibh.
+          Cras ultricies ligula sed magna dictum porta.
+        </p>
+
+        <p class="text-gray-600 mb-6">
+          Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.
+          Donec velit neque, auctor sit amet aliquam vel.
+        </p>
+
+        <div class="flex items-center gap-3 mb-8">
+          <span class="text-red-600 text-xl">🏅</span>
+          <span class="font-semibold">Certified Company</span>
+        </div>
+
+        <button class="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-md font-semibold">
+          READ MORE
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="grid md:grid-cols-4 text-center text-white">
+
+    <div class="bg-red-600 py-10">
+      <h3 class="text-3xl font-bold">15+</h3>
+      <p class="text-sm">Years In Business</p>
+    </div>
+
+    <div class="bg-gray-100 text-gray-800 py-10">
+      <h3 class="text-3xl font-bold">1.5k</h3>
+      <p class="text-sm">Happy Clients</p>
+    </div>
+
+    <div class="bg-slate-900 py-10">
+      <h3 class="text-3xl font-bold">2.5k</h3>
+      <p class="text-sm">Projects Completed</p>
+    </div>
+
+    <div class="bg-red-700 py-10">
+      <h3 class="text-3xl font-bold">150+</h3>
+      <p class="text-sm">Trained Staff</p>
+    </div>
+
+  </section>
+
+  <!-- OUR SERVICES -->
+  <section class="bg-gradient-to-b from-black via-gray-900 to-black py-24 text-white" id="services">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+      <!-- HEADER -->
+      <div class="text-center mb-16">
+        <p class="text-red-500 font-semibold mb-2">Our Services</p>
+        <h2 class="text-3xl md:text-4xl font-bold">
+          We Provide Superior Roofing Services
+        </h2>
+      </div>
+
+      <!-- TOP SERVICES -->
+      <div class="grid md:grid-cols-3 gap-10 mb-20">
+
+        <!-- CARD -->
+        <div>
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Roof installation service" class="rounded-lg mb-6">
+          <h4 class="text-xl font-semibold mb-2">Roof Installations</h4>
+          <p class="text-gray-400 mb-3">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Ut elit tellus, luctus nec ullamcorper.
+          </p>
+          <a href="#" class="text-red-500 font-semibold hover:underline">
+            Read More →
+          </a>
+        </div>
+
+        <!-- CARD -->
+        <div>
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e" alt="Roof repair service" class="rounded-lg mb-6">
+          <h4 class="text-xl font-semibold mb-2">Roof Repair</h4>
+          <p class="text-gray-400 mb-3">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Ut elit tellus, luctus nec ullamcorper.
+          </p>
+          <a href="#" class="text-red-500 font-semibold hover:underline">
+            Read More →
+          </a>
+        </div>
+
+        <!-- CARD -->
+        <div>
+          <img src="https://images.unsplash.com/photo-1599423300746-b62533397364" alt="Leak repair service" class="rounded-lg mb-6">
+          <h4 class="text-xl font-semibold mb-2">Leak Repair</h4>
+          <p class="text-gray-400 mb-3">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Ut elit tellus, luctus nec ullamcorper.
+          </p>
+          <a href="#" class="text-red-500 font-semibold hover:underline">
+            Read More →
+          </a>
+        </div>
+
+      </div>
+
+      <!-- ADDITIONAL SERVICES -->
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+
+  <!-- LEFT CONTENT -->
+  <div>
+    <p class="text-red-500 font-semibold mb-2">Additional Services</p>
+    <h3 class="text-3xl font-bold mb-6">We Also Offer</h3>
+
+    <p class="text-gray-400 mb-6">
+      Cras ultricies ligula sed magna dictum porta.
+      Vestibulum ante ipsum primis in faucibus orci luctus et
+      ultrices posuere cubilia Curae.
+    </p>
+
+    <ul class="space-y-3 text-gray-300 mb-8">
+      <li>✔ Stucco</li>
+      <li>✔ Window Replacement</li>
+      <li>✔ Skylights & Sun Tunnels</li>
+      <li>✔ Chimney Spark Arrestor</li>
+      <li>✔ Interior Sheetrock Repair</li>
+    </ul>
+
+    <button class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded-md font-semibold">
+      KNOW MORE
+    </button>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="w-full h-[260px] sm:h-[320px] md:h-[420px] overflow-hidden rounded-lg shadow-lg">
+    <img
+      src="https://as1.ftcdn.net/v2/jpg/09/80/60/12/1000_F_980601296_sPjBcKsk3B6x5moIdz7vfsnrOxaSVbR5.jpg"
+      alt="Additional roofing services"
+      class="w-full h-full object-cover"
+    />
+  </div>
+
+</div>
+
+    </div>
+  </section>
+
+  <section class="relative py-20 bg-[#f7f6f4] overflow-hidden">
+
+    <!-- subtle background pattern -->
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(0,0,0,0.04),transparent_70%)]"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6">
+
+      <!-- Heading -->
+      <div class="mb-12">
+        <p class="text-red-600 font-semibold uppercase tracking-wide">
+          Why Choose Us
+        </p>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">
+          Six Reasons For People Choosing Us
+        </h2>
+      </div>
+
+      <!-- Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Card -->
+        <div class="bg-white p-8 shadow-md hover:shadow-xl transition rounded-lg text-center">
+          <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-red-100 text-red-600 mb-4">
+            <i class="fa-solid fa-award text-2xl"></i>
+          </div>
+          <h4 class="font-semibold text-red-600 text-lg mb-2">Quality Material</h4>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Click here to change this text. Lorem ipsum dolor sit amet.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 shadow-md hover:shadow-xl transition rounded-lg text-center">
+          <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-red-100 text-red-600 mb-4">
+            <i class="fa-solid fa-circle-check text-2xl"></i>
+          </div>
+          <h4 class="font-semibold text-red-600 text-lg mb-2">Accredited</h4>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Click here to change this text. Lorem ipsum dolor sit amet.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 shadow-md hover:shadow-xl transition rounded-lg text-center">
+          <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-red-100 text-red-600 mb-4">
+            <i class="fa-solid fa-user text-2xl"></i>
+          </div>
+          <h4 class="font-semibold text-red-600 text-lg mb-2">Trained Workers</h4>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Click here to change this text. Lorem ipsum dolor sit amet.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 shadow-md hover:shadow-xl transition rounded-lg text-center">
+          <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-red-100 text-red-600 mb-4">
+            <i class="fa-solid fa-clock text-2xl"></i>
+          </div>
+          <h4 class="font-semibold text-red-600 text-lg mb-2">Time Availability</h4>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Click here to change this text. Lorem ipsum dolor sit amet.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 shadow-md hover:shadow-xl transition rounded-lg text-center">
+          <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-red-100 text-red-600 mb-4">
+            <i class="fa-solid fa-headset text-2xl"></i>
+          </div>
+          <h4 class="font-semibold text-red-600 text-lg mb-2">Quick Response</h4>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Click here to change this text. Lorem ipsum dolor sit amet.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 shadow-md hover:shadow-xl transition rounded-lg text-center">
+          <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-red-100 text-red-600 mb-4">
+            <i class="fa-solid fa-shield text-2xl"></i>
+          </div>
+          <h4 class="font-semibold text-red-600 text-lg mb-2">1 Year Warranty</h4>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Click here to change this text. Lorem ipsum dolor sit amet.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-gray-50">
+
+    <!-- Trust Bar -->
+    <div class="max-w-7xl mx-auto px-6 mb-16 grid grid-cols-1 md:grid-cols-3 gap-6 items-center text-center md:text-left">
+
+      <div>
+        <p class="text-red-600 font-semibold">We Are Business Who Cares, And it Shows</p>
+        <p class="text-gray-500 text-sm mt-1">OVER 540 "5 STARS" REVIEWS AND CLIMBING</p>
+      </div>
+
+      <div class="flex justify-center md:justify-start items-center gap-4">
+        <img src="" alt="Yelp logo" class="h-10">
+        <div>
+          <p class="font-semibold">Rate Us on Yelp</p>
+          <p class="text-sm text-gray-500">248 reviews</p>
+        </div>
+      </div>
+
+      <div class="flex justify-center md:justify-end items-center gap-4">
+        <i class="fa-brands fa-google text-4xl text-red-500"></i>
+        <div>
+          <p class="font-semibold">Rate Us on Google</p>
+          <p class="text-sm text-gray-500">1,248 reviews</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Heading -->
+    <div class="text-center mb-14 px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900">People Say The Nicest Things</h2>
+      <p class="text-gray-500 mt-3 max-w-xl mx-auto">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+      </p>
+    </div>
+
+    <!-- Swiper -->
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="swiper testimonialSwiper">
+        <div class="swiper-wrapper">
+
+          <!-- Slide -->
+          <div class="swiper-slide">
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center h-full">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Jennifer Smith testimonial" class="w-20 h-20 mx-auto rounded-full mb-4">
+              <div class="text-red-500 mb-2">★★★★☆</div>
+              <h4 class="font-semibold">Jennifer Smith</h4>
+              <p class="text-sm text-gray-400 mb-4">CHEF</p>
+              <p class="text-gray-600 text-sm">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus.
+              </p>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center h-full">
+              <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Pamela Duncan testimonial" class="w-20 h-20 mx-auto rounded-full mb-4">
+              <div class="text-red-500 mb-2">★★★★☆</div>
+              <h4 class="font-semibold">Pamela Duncan</h4>
+              <p class="text-sm text-gray-400 mb-4">DIRECTOR</p>
+              <p class="text-gray-600 text-sm">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              </p>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="bg-white p-8 rounded-xl shadow-lg text-center h-full">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Steve Tailor testimonial" class="w-20 h-20 mx-auto rounded-full mb-4">
+              <div class="text-red-500 mb-2">★★★★☆</div>
+              <h4 class="font-semibold">Steve Tailor</h4>
+              <p class="text-sm text-gray-400 mb-4">CFO</p>
+              <p class="text-gray-600 text-sm">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="swiper-pagination mt-8"></div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <section class="relative">
+    <!-- Hero -->
+    <div class="relative h-[320px] md:h-[420px] bg-[url('https://images.unsplash.com/photo-1597764690583-0f1bdc91dca7?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center">
+      <div class="absolute inset-0 bg-black/60"></div>
+
+      <div class="relative max-w-7xl mx-auto h-full flex flex-col justify-center px-6">
+        <p class="text-red-500 uppercase text-sm font-semibold mb-2">
+          Don’t Know What To Start With?
+        </p>
+        <h1 class="text-white text-3xl md:text-4xl font-bold">
+          Get A Solutions For All Roofing Services
+        </h1>
+      </div>
+    </div>
+  </section>
+
+  <section class="relative bg-white py-20" id="contact">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+      <!-- Left : Office Info -->
+      <div>
+        <p class="text-red-600 font-semibold uppercase text-sm mb-2">Offices</p>
+        <h2 class="text-3xl font-bold mb-4">Head Office</h2>
+        <p class="text-gray-600 leading-relaxed max-w-lg mb-8">
+          Cras ultricies ligula sed magna dictum porta. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae.
+        </p>
+
+        <div class="space-y-4 text-gray-700 text-sm">
+          <p><strong>Address:</strong> 24th St. Ave. San Francisco, California</p>
+          <p><strong>Phone:</strong> +1 2345 678</p>
+          <p><strong>Email:</strong> office@example.com</p>
+        </div>
+      </div>
+      <!-- Right : Quote Form -->
+      <div class="bg-white shadow-xl rounded-lg p-10 border right-quora-form">
+        <p class="text-red-600 font-semibold mb-1">Free Consultation</p>
+        <h3 class="text-2xl font-bold mb-8">Get A Free Quote</h3>
+        <form class="space-y-5">
+          <input type="text" placeholder="Enter your full name" class="w-full border rounded-md px-4 py-3 text-sm focus:ring-2 focus:ring-red-500 outline-none">
+
+          <input type="text" placeholder="Phone number" class="w-full border rounded-md px-4 py-3 text-sm focus:ring-2 focus:ring-red-500 outline-none">
+
+          <input type="email" placeholder="Your email" class="w-full border rounded-md px-4 py-3 text-sm focus:ring-2 focus:ring-red-500 outline-none">
+
+          <input type="text" placeholder="Service Description" class="w-full border rounded-md px-4 py-3 text-sm focus:ring-2 focus:ring-red-500 outline-none">
+
+          <textarea rows="4" placeholder="Message" class="w-full border rounded-md px-4 py-3 text-sm focus:ring-2 focus:ring-red-500 outline-none"></textarea>
+
+          <button type="submit" class="bg-red-600 hover:bg-red-700 transition text-white font-semibold px-8 py-3 rounded-md">
+            GET A FREE QUOTE
+          </button>
+
+        </form>
+      </div>
+    </div>
+  </section>
+  `
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0f1f3a] text-gray-300">
+
+    <div class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+      <!-- About -->
+      <div>
+        <h4 class="text-red-500 text-xl font-semibold mb-6">About</h4>
+        <p class="text-sm leading-relaxed mb-6">
+          Cras ultricies ligula sed magna dictum porta. Vestibulum ante primis in faucibus orci luctus et ultrices posuere cubilia Curae.
+        </p>
+
+        <div class="flex gap-4 text-red-500">
+          <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="text-red-500 text-xl font-semibold mb-6">Quick Links</h4>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+          <li><a href="#" class="hover:text-white">Credits</a></li>
+          <li><a href="#" class="hover:text-white">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Our Service -->
+      <div>
+        <h4 class="text-red-500 text-xl font-semibold mb-6">Our Service</h4>
+        <ul class="space-y-3 text-sm">
+          <li><a href="#" class="hover:text-white">Roof Installation</a></li>
+          <li><a href="#" class="hover:text-white">Roof Repair</a></li>
+          <li><a href="#" class="hover:text-white">Leak Repair</a></li>
+          <li><a href="#" class="hover:text-white">Window Changing</a></li>
+        </ul>
+      </div>
+
+      <!-- Free Estimate -->
+      <div>
+        <h4 class="text-red-500 text-xl font-semibold mb-6">Free Estimate</h4>
+        <p class="mb-4 font-semibold text-white">Call Us: +1 2345 6789</p>
+        <p class="text-sm leading-relaxed">
+          Cras ultricies ligula sed magna dictum porta. Vestibulum ante ipsum primis.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between text-sm text-gray-400">
+        <p>Copyright © 2022 Roofing Agency</p>
+        <p>Powered By Astra Theme.</p>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <script>
+    const swiper = new Swiper(".testimonialSwiper", {
+      loop: true,
+      grabCursor: true,
+      spaceBetween: 30,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      breakpoints: {
+        0: {
+          slidesPerView: 1
+        },
+        768: {
+          slidesPerView: 2
+        },
+        1024: {
+          slidesPerView: 3
+        },
+      },
+    });
+  </script>
+
+  <script>
+    const btn = document.getElementById("menuBtn");
+    const icon = document.getElementById("menuIcon");
+    const menu = document.getElementById("mobileMenu");
+    const navbarBg = document.getElementById("navbar-menus-dark-background");
+    const topBg = document.getElementById("top-info-bar-dark-background");
+
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+
+      const isOpen = !menu.classList.contains("hidden");
+
+      if (isOpen) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    });
+
+    function openMenu() {
+      menu.classList.remove("hidden");
+      navbarBg.classList.add("navbar-menus-dark-background");
+      topBg.classList.add("top-info-bar-dark-background");
+      icon.innerHTML = "✕";
+    }
+
+    function closeMenu() {
+      menu.classList.add("hidden");
+      navbarBg.classList.remove("navbar-menus-dark-background");
+      topBg.classList.remove("top-info-bar-dark-background");
+      icon.innerHTML = "☰";
+    }
+
+    // Click outside
+    document.addEventListener("click", (e) => {
+      if (!menu.contains(e.target) && !btn.contains(e.target)) {
+        closeMenu();
+      }
+    });
+
+    // Close on menu link click
+    menu.querySelectorAll("a, button").forEach(el => {
+      el.addEventListener("click", closeMenu);
+    });
+  </script>
+
+
+
+</body>
+
+</html>
